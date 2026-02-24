@@ -1,0 +1,73 @@
+{
+  "id": "entity-001",
+  "name": "Prefeitura Municipal de Novo Horizonte",
+  "type": "prefeitura",
+  "state": "SP",
+  "city": "Novo Horizonte",
+  "population": 58000,
+  "thematicAreas": ["infraestrutura", "educação", "saúde", "meio ambiente"],
+  "annualBudget": 85000000,
+  "readinessDocuments": [
+    {
+      "id": "doc-r-001",
+      "name": "Certidão de Regularidade Fiscal Federal",
+      "status": "ok",
+      "expiresAt": "2026-12-31"
+    },
+    {
+      "id": "doc-r-002",
+      "name": "Certidão de Regularidade Previdenciária",
+      "status": "vencido",
+      "expiresAt": "2026-01-15",
+      "notes": "Processo de renovação em andamento junto ao órgão competente"
+    },
+    {
+      "id": "doc-r-003",
+      "name": "Certidão Negativa de Débitos Trabalhistas",
+      "status": "ok",
+      "expiresAt": "2026-08-20"
+    },
+    {
+      "id": "doc-r-004",
+      "name": "Regularidade com FGTS",
+      "status": "ok",
+      "expiresAt": "2026-11-30"
+    },
+    {
+      "id": "doc-r-005",
+      "name": "Plano Municipal de Educação",
+      "status": "pendente",
+      "notes": "Aguardando aprovação pela Câmara Municipal"
+    },
+    {
+      "id": "doc-r-006",
+      "name": "Licença Ambiental Municipal",
+      "status": "ok",
+      "expiresAt": "2027-03-15"
+    },
+    {
+      "id": "doc-r-007",
+      "name": "Certidão de Regularidade com União",
+      "status": "vencido",
+      "expiresAt": "2026-01-20",
+      "notes": "Débito de R$ 12.400,00 em negociação"
+    },
+    {
+      "id": "doc-r-008",
+      "name": "Comprovante de Contrapartida Orçamentária",
+      "status": "ok"
+    },
+    {
+      "id": "doc-r-009",
+      "name": "Plano Diretor Municipal",
+      "status": "ok",
+      "expiresAt": "2027-06-30"
+    },
+    {
+      "id": "doc-r-010",
+      "name": "Regularidade com INSS",
+      "status": "ok",
+      "expiresAt": "2026-09-10"
+    }
+  ]
+}

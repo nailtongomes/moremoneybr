@@ -1,0 +1,288 @@
+[
+  {
+    "id": "log-001",
+    "projectId": "proj-001",
+    "timestamp": "2026-01-15T09:00:00Z",
+    "actor": "Ana Lúcia",
+    "action": "Projeto criado a partir da oportunidade 'Programa de Pavimentação de Vias Urbanas'",
+    "category": "stage_change"
+  },
+  {
+    "id": "log-002",
+    "projectId": "proj-001",
+    "timestamp": "2026-01-15T14:00:00Z",
+    "actor": "Ana Lúcia",
+    "action": "Item 'Preparar documentação de contrapartida' marcado como concluido",
+    "category": "checklist"
+  },
+  {
+    "id": "log-003",
+    "projectId": "proj-001",
+    "timestamp": "2026-01-15T16:00:00Z",
+    "actor": "Carlos Eduardo",
+    "action": "Documento 'Cronograma_Fisico_Financeiro.xlsx' enviado",
+    "category": "document"
+  },
+  {
+    "id": "log-004",
+    "projectId": "proj-001",
+    "timestamp": "2026-01-20T10:30:00Z",
+    "actor": "Ana Lúcia",
+    "action": "Item 'Elaborar Plano de Trabalho' marcado como concluido",
+    "category": "checklist"
+  },
+  {
+    "id": "log-005",
+    "projectId": "proj-001",
+    "timestamp": "2026-01-20T10:30:00Z",
+    "actor": "Ana Lúcia",
+    "action": "Documento 'Plano_de_Trabalho_Pavimentacao_v3.pdf' enviado",
+    "category": "document"
+  },
+  {
+    "id": "log-006",
+    "projectId": "proj-001",
+    "timestamp": "2026-01-25T15:00:00Z",
+    "actor": "Sistema",
+    "action": "Projeto avançado para estágio 'Em Elaboração'",
+    "details": "Transição após aprovação do Plano de Trabalho",
+    "category": "stage_change"
+  },
+  {
+    "id": "log-007",
+    "projectId": "proj-001",
+    "timestamp": "2026-02-05T11:45:00Z",
+    "actor": "Carlos Eduardo",
+    "action": "Documento 'Orcamento_Detalhado.xlsx' enviado",
+    "category": "document"
+  },
+  {
+    "id": "log-008",
+    "projectId": "proj-001",
+    "timestamp": "2026-02-10T09:30:00Z",
+    "actor": "Ana Lúcia",
+    "action": "Item 'Desenvolver Projeto Técnico de Engenharia' marcado como em_andamento",
+    "category": "checklist"
+  },
+  {
+    "id": "log-009",
+    "projectId": "proj-001",
+    "timestamp": "2026-02-15T15:20:00Z",
+    "actor": "Eng. Ricardo Silva",
+    "action": "Documento 'Projeto_Executivo_Engenharia_Rascunho.dwg' enviado",
+    "category": "document"
+  },
+  {
+    "id": "log-010",
+    "projectId": "proj-001",
+    "timestamp": "2026-02-18T14:22:00Z",
+    "actor": "Sistema",
+    "action": "Alerta: Certidão de Regularidade Previdenciária vencida bloqueia submissão",
+    "details": "Renovar certidão antes de submeter proposta",
+    "category": "alert"
+  },
+  {
+    "id": "log-011",
+    "projectId": "proj-002",
+    "timestamp": "2025-12-10T10:30:00Z",
+    "actor": "Ana Lúcia",
+    "action": "Projeto criado a partir da oportunidade 'Equipamentos para Unidades Básicas de Saúde'",
+    "category": "stage_change"
+  },
+  {
+    "id": "log-012",
+    "projectId": "proj-002",
+    "timestamp": "2025-12-15T09:00:00Z",
+    "actor": "Dra. Mariana Costa",
+    "action": "Item 'Levantar necessidades das UBS' marcado como concluido",
+    "category": "checklist"
+  },
+  {
+    "id": "log-013",
+    "projectId": "proj-002",
+    "timestamp": "2025-12-20T14:00:00Z",
+    "actor": "Ana Lúcia",
+    "action": "Projeto avançado para estágio 'Qualificada'",
+    "category": "stage_change"
+  },
+  {
+    "id": "log-014",
+    "projectId": "proj-002",
+    "timestamp": "2026-01-05T15:30:00Z",
+    "actor": "Ana Lúcia",
+    "action": "Documento 'Plano_Trabalho_UBS.pdf' enviado",
+    "category": "document"
+  },
+  {
+    "id": "log-015",
+    "projectId": "proj-002",
+    "timestamp": "2026-01-08T10:00:00Z",
+    "actor": "Ana Lúcia",
+    "action": "Projeto avançado para estágio 'Em Elaboração'",
+    "category": "stage_change"
+  },
+  {
+    "id": "log-016",
+    "projectId": "proj-002",
+    "timestamp": "2026-01-12T11:00:00Z",
+    "actor": "Técnico João Martins",
+    "action": "Documento 'Especificacoes_Tecnicas_Equipamentos.docx' enviado",
+    "category": "document"
+  },
+  {
+    "id": "log-017",
+    "projectId": "proj-002",
+    "timestamp": "2026-01-20T10:15:00Z",
+    "actor": "Ana Lúcia",
+    "action": "Documento 'Comprovante_Contrapartida_20pct.pdf' enviado",
+    "category": "document"
+  },
+  {
+    "id": "log-018",
+    "projectId": "proj-002",
+    "timestamp": "2026-02-10T16:45:00Z",
+    "actor": "Ana Lúcia",
+    "action": "Proposta submetida nos sistemas da concedente",
+    "details": "Protocolo: 2026/MS/0087432",
+    "category": "stage_change"
+  },
+  {
+    "id": "log-019",
+    "projectId": "proj-002",
+    "timestamp": "2026-02-10T16:45:00Z",
+    "actor": "Ana Lúcia",
+    "action": "Projeto avançado para estágio 'Submetida'",
+    "category": "stage_change"
+  },
+  {
+    "id": "log-020",
+    "projectId": "proj-006",
+    "timestamp": "2025-12-05T11:45:00Z",
+    "actor": "Ana Lúcia",
+    "action": "Projeto criado a partir da oportunidade 'Programa de Iluminação Pública LED'",
+    "category": "stage_change"
+  },
+  {
+    "id": "log-021",
+    "projectId": "proj-006",
+    "timestamp": "2025-12-15T14:00:00Z",
+    "actor": "Eng. Elétrico Paulo Mendes",
+    "action": "Documento 'Diagnostico_Energetico_Completo.pdf' enviado",
+    "category": "document"
+  },
+  {
+    "id": "log-022",
+    "projectId": "proj-006",
+    "timestamp": "2025-12-15T14:00:00Z",
+    "actor": "Ana Lúcia",
+    "action": "Item 'Realizar diagnóstico energético' marcado como concluido",
+    "category": "checklist"
+  },
+  {
+    "id": "log-023",
+    "projectId": "proj-006",
+    "timestamp": "2025-12-20T09:00:00Z",
+    "actor": "Ana Lúcia",
+    "action": "Projeto avançado para estágio 'Qualificada'",
+    "category": "stage_change"
+  },
+  {
+    "id": "log-024",
+    "projectId": "proj-006",
+    "timestamp": "2026-01-10T10:30:00Z",
+    "actor": "Ana Lúcia",
+    "action": "Projeto avançado para estágio 'Em Elaboração'",
+    "category": "stage_change"
+  },
+  {
+    "id": "log-025",
+    "projectId": "proj-006",
+    "timestamp": "2026-02-05T16:30:00Z",
+    "actor": "Eng. Paulo Mendes",
+    "action": "Documento 'Projeto_Eletrico_Preliminar.pdf' enviado",
+    "category": "document"
+  },
+  {
+    "id": "log-026",
+    "projectId": "proj-006",
+    "timestamp": "2026-02-08T10:00:00Z",
+    "actor": "Carlos Eduardo",
+    "action": "Documento 'Memorial_Descritivo.docx' enviado",
+    "category": "document"
+  },
+  {
+    "id": "log-027",
+    "projectId": "proj-006",
+    "timestamp": "2026-02-20T10:20:00Z",
+    "actor": "Ana Lúcia",
+    "action": "Reunião com Secretário de Planejamento — revisão do cronograma",
+    "details": "Ajustes solicitados no prazo de execução da fase 2",
+    "category": "comment"
+  },
+  {
+    "id": "log-028",
+    "projectId": "proj-004",
+    "timestamp": "2025-11-01T13:20:00Z",
+    "actor": "Ana Lúcia",
+    "action": "Projeto criado a partir da oportunidade 'Aquisição de Ônibus Escolares'",
+    "category": "stage_change"
+  },
+  {
+    "id": "log-029",
+    "projectId": "proj-004",
+    "timestamp": "2025-11-10T10:00:00Z",
+    "actor": "Ana Lúcia",
+    "action": "Projeto avançado para estágio 'Qualificada'",
+    "category": "stage_change"
+  },
+  {
+    "id": "log-030",
+    "projectId": "proj-004",
+    "timestamp": "2025-11-20T14:30:00Z",
+    "actor": "Ana Lúcia",
+    "action": "Projeto avançado para estágio 'Em Elaboração'",
+    "category": "stage_change"
+  },
+  {
+    "id": "log-031",
+    "projectId": "proj-004",
+    "timestamp": "2025-12-05T11:00:00Z",
+    "actor": "Ana Lúcia",
+    "action": "Projeto avançado para estágio 'Submetida'",
+    "category": "stage_change"
+  },
+  {
+    "id": "log-032",
+    "projectId": "proj-004",
+    "timestamp": "2026-01-15T09:00:00Z",
+    "actor": "Sistema",
+    "action": "Proposta aprovada pela concedente",
+    "details": "Aprovação de 3 veículos — valor total: R$ 750.000,00",
+    "category": "stage_change"
+  },
+  {
+    "id": "log-033",
+    "projectId": "proj-004",
+    "timestamp": "2026-01-15T09:00:00Z",
+    "actor": "Sistema",
+    "action": "Projeto avançado para estágio 'Aprovada'",
+    "category": "stage_change"
+  },
+  {
+    "id": "log-034",
+    "projectId": "proj-004",
+    "timestamp": "2026-01-28T09:30:00Z",
+    "actor": "José Carlos",
+    "action": "Veículos recebidos e vistoriados",
+    "details": "3 ônibus Mercedes-Benz OF-1721, ano 2026",
+    "category": "checklist"
+  },
+  {
+    "id": "log-035",
+    "projectId": "proj-004",
+    "timestamp": "2026-01-28T09:30:00Z",
+    "actor": "José Carlos",
+    "action": "Item 'Receber veículos aprovados' marcado como concluido",
+    "category": "checklist"
+  }
+]

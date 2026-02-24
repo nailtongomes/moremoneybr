@@ -1,0 +1,152 @@
+[
+  {
+    "id": "doc-001",
+    "projectId": "proj-001",
+    "name": "Plano_de_Trabalho_Pavimentacao_v3.pdf",
+    "type": "pdf",
+    "category": "elaboracao",
+    "uploadedAt": "2026-01-20T10:30:00Z",
+    "status": "aprovado",
+    "sizeKb": 1240
+  },
+  {
+    "id": "doc-002",
+    "projectId": "proj-001",
+    "name": "Projeto_Executivo_Engenharia_Rascunho.dwg",
+    "type": "outro",
+    "category": "elaboracao",
+    "uploadedAt": "2026-02-15T15:20:00Z",
+    "status": "pendente",
+    "sizeKb": 3890
+  },
+  {
+    "id": "doc-003",
+    "projectId": "proj-001",
+    "name": "Orcamento_Detalhado.xlsx",
+    "type": "xlsx",
+    "category": "elaboracao",
+    "uploadedAt": "2026-02-05T11:45:00Z",
+    "status": "enviado",
+    "sizeKb": 215
+  },
+  {
+    "id": "doc-004",
+    "projectId": "proj-001",
+    "name": "Cronograma_Fisico_Financeiro.xlsx",
+    "type": "xlsx",
+    "category": "elaboracao",
+    "uploadedAt": "2026-01-15T16:00:00Z",
+    "status": "enviado",
+    "sizeKb": 98
+  },
+  {
+    "id": "doc-005",
+    "projectId": "proj-002",
+    "name": "Plano_Trabalho_UBS.pdf",
+    "type": "pdf",
+    "category": "elaboracao",
+    "uploadedAt": "2026-01-05T15:30:00Z",
+    "status": "aprovado",
+    "sizeKb": 820
+  },
+  {
+    "id": "doc-006",
+    "projectId": "proj-002",
+    "name": "Especificacoes_Tecnicas_Equipamentos.docx",
+    "type": "docx",
+    "category": "elaboracao",
+    "uploadedAt": "2026-01-12T11:00:00Z",
+    "status": "aprovado",
+    "sizeKb": 456
+  },
+  {
+    "id": "doc-007",
+    "projectId": "proj-002",
+    "name": "Comprovante_Contrapartida_20pct.pdf",
+    "type": "pdf",
+    "category": "habilitacao",
+    "uploadedAt": "2026-01-20T10:15:00Z",
+    "status": "aprovado",
+    "sizeKb": 122
+  },
+  {
+    "id": "doc-008",
+    "projectId": "proj-002",
+    "name": "Termo_Compromisso_Assinado.pdf",
+    "type": "pdf",
+    "category": "elaboracao",
+    "uploadedAt": "2026-02-01T09:00:00Z",
+    "status": "aprovado",
+    "sizeKb": 95
+  },
+  {
+    "id": "doc-009",
+    "projectId": "proj-006",
+    "name": "Diagnostico_Energetico_Completo.pdf",
+    "type": "pdf",
+    "category": "elaboracao",
+    "uploadedAt": "2025-12-15T14:00:00Z",
+    "status": "aprovado",
+    "sizeKb": 2340
+  },
+  {
+    "id": "doc-010",
+    "projectId": "proj-006",
+    "name": "Levantamento_Pontos_Iluminacao.xlsx",
+    "type": "xlsx",
+    "category": "elaboracao",
+    "uploadedAt": "2025-12-15T14:10:00Z",
+    "status": "aprovado",
+    "sizeKb": 178
+  },
+  {
+    "id": "doc-011",
+    "projectId": "proj-006",
+    "name": "Projeto_Eletrico_Preliminar.pdf",
+    "type": "pdf",
+    "category": "elaboracao",
+    "uploadedAt": "2026-02-05T16:30:00Z",
+    "status": "enviado",
+    "sizeKb": 1560
+  },
+  {
+    "id": "doc-012",
+    "projectId": "proj-006",
+    "name": "Memorial_Descritivo.docx",
+    "type": "docx",
+    "category": "elaboracao",
+    "uploadedAt": "2026-02-08T10:00:00Z",
+    "status": "enviado",
+    "sizeKb": 234
+  },
+  {
+    "id": "doc-013",
+    "projectId": "proj-004",
+    "name": "Termo_Recebimento_Veiculos.pdf",
+    "type": "pdf",
+    "category": "prestacao",
+    "uploadedAt": "2026-01-28T09:30:00Z",
+    "status": "aprovado",
+    "sizeKb": 340
+  },
+  {
+    "id": "doc-014",
+    "projectId": "proj-004",
+    "name": "Fotos_Veiculos_Recebidos.pdf",
+    "type": "pdf",
+    "category": "prestacao",
+    "uploadedAt": "2026-01-28T10:00:00Z",
+    "status": "aprovado",
+    "sizeKb": 4120
+  },
+  {
+    "id": "doc-015",
+    "projectId": "proj-004",
+    "name": "Relacao_Rotas_Atendidas.xlsx",
+    "type": "xlsx",
+    "category": "prestacao",
+    "uploadedAt": "2025-12-10T11:20:00Z",
+    "status": "aprovado",
+    "sizeKb": 67
+  }
+]

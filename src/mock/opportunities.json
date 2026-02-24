@@ -1,0 +1,301 @@
+[
+  {
+    "id": "opp-001",
+    "title": "Programa de Pavimentação de Vias Urbanas",
+    "source": "Portal Federal de Transferências",
+    "thematicArea": "infraestrutura",
+    "description": "Recursos destinados à pavimentação e recapeamento de vias em municípios de pequeno e médio porte, com foco em vias de alto fluxo em áreas urbanas consolidadas.",
+    "estimatedValue": 1500000,
+    "minValue": 300000,
+    "deadline": "2026-03-22",
+    "effortLevel": "medio",
+    "requiredDocuments": [
+      "Certidão de Regularidade Fiscal",
+      "Plano de Trabalho",
+      "Projeto Técnico de Engenharia"
+    ],
+    "eligibilityCriteria": [
+      "Município com até 100 mil habitantes",
+      "Contrapartida mínima de 10% do valor total",
+      "Ausência de restrições em sistemas de controle federal"
+    ],
+    "status": "aberta",
+    "tags": ["pavimentação", "infraestrutura urbana", "mobilidade"]
+  },
+  {
+    "id": "opp-002",
+    "title": "Equipamentos para Unidades Básicas de Saúde",
+    "source": "Ministério da Saúde - Programa de Estruturação",
+    "thematicArea": "saúde",
+    "description": "Aquisição de equipamentos médicos e mobiliário para ampliação e modernização de Unidades Básicas de Saúde (UBS) na atenção primária.",
+    "estimatedValue": 450000,
+    "minValue": 90000,
+    "deadline": "2026-03-10",
+    "effortLevel": "baixo",
+    "requiredDocuments": [
+      "Certidão de Regularidade Previdenciária",
+      "Termo de Compromisso",
+      "Plano Municipal de Saúde"
+    ],
+    "eligibilityCriteria": [
+      "Município com UBS cadastradas no sistema",
+      "Contrapartida de 20%",
+      "Comprovação de equipe mínima de saúde"
+    ],
+    "status": "aberta",
+    "tags": ["saúde", "equipamentos", "UBS"]
+  },
+  {
+    "id": "opp-003",
+    "title": "Construção de Creches e Pré-Escolas",
+    "source": "Fundo Nacional de Desenvolvimento da Educação",
+    "thematicArea": "educação",
+    "description": "Financiamento para construção de novas unidades de educação infantil (creches e pré-escolas) em municípios com déficit de vagas.",
+    "estimatedValue": 2800000,
+    "minValue": 700000,
+    "deadline": "2026-05-15",
+    "effortLevel": "alto",
+    "requiredDocuments": [
+      "Plano Municipal de Educação",
+      "Projeto Arquitetônico",
+      "Certidão de Regularidade com União",
+      "Comprovante de terreno regularizado"
+    ],
+    "eligibilityCriteria": [
+      "Déficit comprovado de vagas em educação infantil",
+      "Terreno próprio e regularizado",
+      "Contrapartida de 25%"
+    ],
+    "status": "aberta",
+    "tags": ["educação", "infraestrutura", "creche", "pré-escola"]
+  },
+  {
+    "id": "opp-004",
+    "title": "Programa de Coleta Seletiva e Compostagem",
+    "source": "Ministério do Meio Ambiente",
+    "thematicArea": "meio ambiente",
+    "description": "Apoio à implantação e ampliação de sistemas de coleta seletiva de resíduos sólidos e unidades de compostagem em municípios.",
+    "estimatedValue": 680000,
+    "minValue": 150000,
+    "deadline": "2026-04-20",
+    "effortLevel": "medio",
+    "requiredDocuments": [
+      "Plano Municipal de Gestão de Resíduos Sólidos",
+      "Licença Ambiental Municipal",
+      "Projeto Técnico"
+    ],
+    "eligibilityCriteria": [
+      "Plano de Gestão de Resíduos aprovado",
+      "População até 150 mil habitantes",
+      "Contrapartida de 15%"
+    ],
+    "status": "aberta",
+    "tags": ["meio ambiente", "resíduos sólidos", "sustentabilidade"]
+  },
+  {
+    "id": "opp-005",
+    "title": "Modernização de Sistemas de Abastecimento de Água",
+    "source": "Portal Federal de Transferências",
+    "thematicArea": "infraestrutura",
+    "description": "Recursos para ampliação e modernização de sistemas de captação, tratamento e distribuição de água potável em municípios de pequeno porte.",
+    "estimatedValue": 3200000,
+    "minValue": 800000,
+    "deadline": "2026-05-30",
+    "effortLevel": "alto",
+    "requiredDocuments": [
+      "Diagnóstico técnico do sistema atual",
+      "Projeto de Engenharia",
+      "Certidão de Regularidade Fiscal Federal",
+      "Outorga de uso de recursos hídricos"
+    ],
+    "eligibilityCriteria": [
+      "Sistema de abastecimento deficitário comprovado",
+      "Município com até 50 mil habitantes",
+      "Contrapartida de 20%"
+    ],
+    "status": "aberta",
+    "tags": ["saneamento", "água", "infraestrutura"]
+  },
+  {
+    "id": "opp-006",
+    "title": "Aquisição de Ônibus Escolares",
+    "source": "Fundo Nacional de Desenvolvimento da Educação",
+    "thematicArea": "educação",
+    "description": "Transferência de veículos para transporte escolar de estudantes da educação básica da zona rural.",
+    "estimatedValue": 850000,
+    "deadline": "2026-03-05",
+    "effortLevel": "baixo",
+    "requiredDocuments": [
+      "Termo de Adesão",
+      "Declaração de rotas",
+      "Certidão Negativa de Débitos Trabalhistas"
+    ],
+    "eligibilityCriteria": [
+      "Atendimento prioritário à zona rural",
+      "Municípios com até 80 mil habitantes",
+      "Sem contrapartida obrigatória"
+    ],
+    "status": "aberta",
+    "tags": ["educação", "transporte escolar", "zona rural"]
+  },
+  {
+    "id": "opp-007",
+    "title": "Reforma e Ampliação de Quadras Esportivas",
+    "source": "Ministério do Esporte e Juventude",
+    "thematicArea": "esporte",
+    "description": "Apoio financeiro para reforma, ampliação ou construção de quadras poliesportivas em escolas e centros comunitários.",
+    "estimatedValue": 320000,
+    "minValue": 80000,
+    "deadline": "2026-03-02",
+    "effortLevel": "baixo",
+    "requiredDocuments": [
+      "Projeto básico",
+      "Certidão de propriedade do terreno",
+      "Regularidade com FGTS"
+    ],
+    "eligibilityCriteria": [
+      "Municípios com até 100 mil habitantes",
+      "Contrapartida de 10%",
+      "Espaço já existente ou terreno próprio"
+    ],
+    "status": "aberta",
+    "tags": ["esporte", "quadra", "lazer"]
+  },
+  {
+    "id": "opp-008",
+    "title": "Programa de Iluminação Pública LED",
+    "source": "Portal Federal de Transferências",
+    "thematicArea": "infraestrutura",
+    "description": "Substituição de sistemas de iluminação pública convencional por tecnologia LED, visando eficiência energética e redução de custos.",
+    "estimatedValue": 980000,
+    "minValue": 200000,
+    "deadline": "2026-05-10",
+    "effortLevel": "medio",
+    "requiredDocuments": [
+      "Diagnóstico energético",
+      "Projeto de Engenharia Elétrica",
+      "Certidão de Regularidade com União"
+    ],
+    "eligibilityCriteria": [
+      "Municípios com até 120 mil habitantes",
+      "Contrapartida de 15%",
+      "Sistema de iluminação pública já existente"
+    ],
+    "status": "aberta",
+    "tags": ["iluminação", "LED", "eficiência energética"]
+  },
+  {
+    "id": "opp-009",
+    "title": "Capacitação de Agentes Comunitários de Saúde",
+    "source": "Ministério da Saúde - Programa de Formação",
+    "thematicArea": "saúde",
+    "description": "Recursos para formação continuada e capacitação técnica de agentes comunitários de saúde (ACS) na atenção primária.",
+    "estimatedValue": 180000,
+    "deadline": "2026-04-01",
+    "effortLevel": "baixo",
+    "requiredDocuments": [
+      "Relação de ACS cadastrados",
+      "Plano de Capacitação",
+      "Regularidade com INSS"
+    ],
+    "eligibilityCriteria": [
+      "Municípios com programa de ACS ativo",
+      "Mínimo de 20 agentes cadastrados",
+      "Sem contrapartida"
+    ],
+    "status": "aberta",
+    "tags": ["saúde", "capacitação", "atenção primária"]
+  },
+  {
+    "id": "opp-010",
+    "title": "Revitalização de Praças e Áreas Verdes",
+    "source": "Portal Federal de Transferências",
+    "thematicArea": "meio ambiente",
+    "description": "Apoio à recuperação, revitalização e criação de praças públicas e áreas verdes urbanas com foco em lazer e qualidade de vida.",
+    "estimatedValue": 520000,
+    "minValue": 120000,
+    "deadline": "2026-04-15",
+    "effortLevel": "medio",
+    "requiredDocuments": [
+      "Projeto paisagístico",
+      "Plano Diretor Municipal",
+      "Licença Ambiental Municipal"
+    ],
+    "eligibilityCriteria": [
+      "Áreas públicas identificadas",
+      "Contrapartida de 12%",
+      "Municípios até 100 mil habitantes"
+    ],
+    "status": "aberta",
+    "tags": ["meio ambiente", "praças", "urbanização"]
+  },
+  {
+    "id": "opp-011",
+    "title": "Digitalização de Acervos Escolares",
+    "source": "Ministério da Educação - Programa de Tecnologia",
+    "thematicArea": "educação",
+    "description": "Recursos para aquisição de equipamentos e softwares para digitalização de bibliotecas e acervos escolares municipais.",
+    "estimatedValue": 240000,
+    "deadline": "2025-10-15",
+    "effortLevel": "baixo",
+    "requiredDocuments": [
+      "Plano de trabalho",
+      "Relação de unidades escolares",
+      "Certidão de Regularidade Fiscal"
+    ],
+    "eligibilityCriteria": [
+      "Escolas municipais com biblioteca física",
+      "Contrapartida de 10%"
+    ],
+    "status": "encerrada",
+    "tags": ["educação", "tecnologia", "biblioteca"]
+  },
+  {
+    "id": "opp-012",
+    "title": "Construção de Unidades de Pronto Atendimento (UPA)",
+    "source": "Ministério da Saúde - Programa de Estruturação",
+    "thematicArea": "saúde",
+    "description": "Financiamento para construção de Unidades de Pronto Atendimento 24h em municípios com demanda comprovada.",
+    "estimatedValue": 4500000,
+    "minValue": 1000000,
+    "deadline": "2026-06-20",
+    "effortLevel": "alto",
+    "requiredDocuments": [
+      "Estudo de demanda populacional",
+      "Projeto Arquitetônico e de Engenharia completo",
+      "Certidão de Regularidade Previdenciária",
+      "Certidão de Regularidade com União",
+      "Comprovante de terreno regularizado"
+    ],
+    "eligibilityCriteria": [
+      "População acima de 50 mil habitantes",
+      "Déficit comprovado no atendimento de urgência",
+      "Contrapartida de 30%",
+      "Terreno próprio com área mínima de 2.000m²"
+    ],
+    "status": "aberta",
+    "tags": ["saúde", "UPA", "urgência", "infraestrutura"]
+  },
+  {
+    "id": "opp-013",
+    "title": "Programa de Recuperação de Estradas Vicinais",
+    "source": "Portal Federal de Transferências",
+    "thematicArea": "infraestrutura",
+    "description": "Recursos para recuperação e manutenção de estradas vicinais em áreas rurais, priorizando escoamento de produção agrícola.",
+    "estimatedValue": 1200000,
+    "minValue": 250000,
+    "deadline": "2025-11-28",
+    "effortLevel": "medio",
+    "requiredDocuments": [
+      "Mapeamento de estradas",
+      "Projeto técnico",
+      "Certidão de Regularidade Fiscal Federal"
+    ],
+    "eligibilityCriteria": [
+      "Municípios com economia baseada na agricultura",
+      "Contrapartida de 15%"
+    ],
+    "status": "suspensa",
+    "tags": ["infraestrutura", "estradas", "zona rural"]
+  }
+]

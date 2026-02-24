@@ -1,0 +1,93 @@
+[
+  {
+    "id": "proj-001",
+    "opportunityId": "opp-001",
+    "title": "Pavimentação do Bairro Industrial — Fase 1",
+    "description": "Recapeamento de 4,2 km de vias no distrito industrial sul, beneficiando transporte de carga e mobilidade de trabalhadores.",
+    "estimatedValue": 980000,
+    "stage": "em_elaboracao",
+    "thematicArea": "infraestrutura",
+    "deadline": "2026-03-04",
+    "createdAt": "2026-01-15T09:00:00Z",
+    "updatedAt": "2026-02-18T14:22:00Z",
+    "tags": ["pavimentação", "infraestrutura", "distrito industrial"]
+  },
+  {
+    "id": "proj-002",
+    "opportunityId": "opp-002",
+    "title": "Modernização UBS Central e UBS Jardim das Flores",
+    "description": "Aquisição de 18 equipamentos médicos e 45 itens de mobiliário para duas unidades básicas de saúde com maior demanda.",
+    "estimatedValue": 320000,
+    "stage": "submetida",
+    "thematicArea": "saúde",
+    "deadline": "2026-03-10",
+    "createdAt": "2025-12-10T10:30:00Z",
+    "updatedAt": "2026-02-10T16:45:00Z",
+    "tags": ["saúde", "equipamentos", "UBS"]
+  },
+  {
+    "id": "proj-003",
+    "opportunityId": "opp-004",
+    "title": "Implantação de Coleta Seletiva em 12 Bairros",
+    "description": "Sistema de coleta seletiva porta a porta com centro de triagem e unidade de compostagem de resíduos orgânicos.",
+    "estimatedValue": 580000,
+    "stage": "qualificada",
+    "thematicArea": "meio ambiente",
+    "deadline": "2026-04-20",
+    "createdAt": "2026-01-20T08:15:00Z",
+    "updatedAt": "2026-02-15T11:00:00Z",
+    "tags": ["meio ambiente", "resíduos sólidos", "sustentabilidade"]
+  },
+  {
+    "id": "proj-004",
+    "opportunityId": "opp-006",
+    "title": "Aquisição de 3 Ônibus para Transporte Escolar Rural",
+    "description": "Veículos para substituir frota antiga que atende 8 rotas na zona rural do município.",
+    "estimatedValue": 750000,
+    "stage": "aprovada",
+    "thematicArea": "educação",
+    "deadline": "2026-03-05",
+    "createdAt": "2025-11-01T13:20:00Z",
+    "updatedAt": "2026-01-28T09:30:00Z",
+    "tags": ["educação", "transporte escolar", "zona rural"]
+  },
+  {
+    "id": "proj-005",
+    "opportunityId": "opp-007",
+    "title": "Reforma da Quadra Poliesportiva do CRAS Norte",
+    "description": "Recuperação estrutural e pintura da quadra comunitária com instalação de nova cobertura e iluminação LED.",
+    "estimatedValue": 185000,
+    "stage": "identificada",
+    "thematicArea": "esporte",
+    "deadline": "2026-03-02",
+    "createdAt": "2026-02-15T15:00:00Z",
+    "updatedAt": "2026-02-15T15:00:00Z",
+    "tags": ["esporte", "quadra", "lazer"]
+  },
+  {
+    "id": "proj-006",
+    "opportunityId": "opp-008",
+    "title": "Modernização da Iluminação Pública — Centro e Avenidas Principais",
+    "description": "Substituição de 1.240 pontos de iluminação convencional por LED em vias de maior circulação.",
+    "estimatedValue": 720000,
+    "stage": "em_elaboracao",
+    "thematicArea": "infraestrutura",
+    "deadline": "2026-05-10",
+    "createdAt": "2025-12-05T11:45:00Z",
+    "updatedAt": "2026-02-20T10:20:00Z",
+    "tags": ["iluminação", "LED", "eficiência energética"]
+  },
+  {
+    "id": "proj-007",
+    "opportunityId": "opp-010",
+    "title": "Revitalização da Praça da Matriz e Parque Linear do Córrego Limpo",
+    "description": "Recuperação da praça central com novo paisagismo e criação de área verde linear de 1,8 km ao longo do córrego.",
+    "estimatedValue": 450000,
+    "stage": "identificada",
+    "thematicArea": "meio ambiente",
+    "deadline": "2026-04-15",
+    "createdAt": "2026-02-18T09:10:00Z",
+    "updatedAt": "2026-02-18T09:10:00Z",
+    "tags": ["meio ambiente", "praças", "urbanização"]
+  }
+]

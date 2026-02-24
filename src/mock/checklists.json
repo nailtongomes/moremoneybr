@@ -1,0 +1,312 @@
+[
+  {
+    "id": "chk-001",
+    "projectId": "proj-001",
+    "category": "elaboracao",
+    "label": "Elaborar Plano de Trabalho",
+    "description": "Documento descrevendo metas, cronograma físico-financeiro, metodologia de execução e indicadores de resultado.",
+    "status": "concluido",
+    "required": true,
+    "completedAt": "2026-01-20T10:30:00Z"
+  },
+  {
+    "id": "chk-002",
+    "projectId": "proj-001",
+    "category": "elaboracao",
+    "label": "Desenvolver Projeto Técnico de Engenharia",
+    "description": "Projeto executivo com planilha orçamentária, memorial descritivo e plantas técnicas.",
+    "status": "em_andamento",
+    "required": true
+  },
+  {
+    "id": "chk-003",
+    "projectId": "proj-001",
+    "category": "elaboracao",
+    "label": "Obter Certidões de Regularidade",
+    "description": "Reunir todas as certidões fiscais, previdenciárias e trabalhistas necessárias.",
+    "status": "bloqueado",
+    "required": true
+  },
+  {
+    "id": "chk-004",
+    "projectId": "proj-001",
+    "category": "elaboracao",
+    "label": "Elaborar Cronograma de Execução",
+    "description": "Definir etapas, prazos e marcos de acompanhamento da obra.",
+    "status": "pendente",
+    "required": true
+  },
+  {
+    "id": "chk-005",
+    "projectId": "proj-001",
+    "category": "elaboracao",
+    "label": "Preparar documentação de contrapartida",
+    "description": "Comprovante de disponibilidade orçamentária para contrapartida de 10%.",
+    "status": "concluido",
+    "required": true,
+    "completedAt": "2026-01-15T14:00:00Z"
+  },
+  {
+    "id": "chk-036",
+    "projectId": "proj-001",
+    "category": "elaboracao",
+    "label": "Obter licença para execução de obras",
+    "description": "Autorização municipal para início das obras de pavimentação — emitida pela Secretaria de Obras.",
+    "status": "pendente",
+    "required": true
+  },
+  {
+    "id": "chk-006",
+    "projectId": "proj-001",
+    "category": "prestacao",
+    "label": "Realizar processo licitatório",
+    "description": "Conduzir licitação para contratação da empresa executora.",
+    "status": "pendente",
+    "required": true
+  },
+  {
+    "id": "chk-007",
+    "projectId": "proj-001",
+    "category": "prestacao",
+    "label": "Abrir conta bancária específica",
+    "description": "Conta vinculada ao convênio para movimentação dos recursos.",
+    "status": "pendente",
+    "required": true
+  },
+  {
+    "id": "chk-008",
+    "projectId": "proj-001",
+    "category": "prestacao",
+    "label": "Realizar vistorias técnicas mensais",
+    "description": "Registro fotográfico e relatórios de acompanhamento da execução.",
+    "status": "pendente",
+    "required": false
+  },
+  {
+    "id": "chk-009",
+    "projectId": "proj-001",
+    "category": "prestacao",
+    "label": "Organizar comprovantes fiscais",
+    "description": "Notas fiscais, recibos e documentação de pagamentos.",
+    "status": "pendente",
+    "required": true
+  },
+  {
+    "id": "chk-010",
+    "projectId": "proj-001",
+    "category": "prestacao",
+    "label": "Elaborar relatório final de prestação de contas",
+    "description": "Documento consolidado com execução físico-financeira e resultados alcançados.",
+    "status": "pendente",
+    "required": true
+  },
+  {
+    "id": "chk-011",
+    "projectId": "proj-002",
+    "category": "elaboracao",
+    "label": "Levantar necessidades das UBS",
+    "description": "Diagnóstico de equipamentos e mobiliário necessários em cada unidade.",
+    "status": "concluido",
+    "required": true,
+    "completedAt": "2025-12-15T09:00:00Z"
+  },
+  {
+    "id": "chk-012",
+    "projectId": "proj-002",
+    "category": "elaboracao",
+    "label": "Elaborar Plano de Trabalho",
+    "status": "concluido",
+    "required": true,
+    "completedAt": "2026-01-05T15:30:00Z"
+  },
+  {
+    "id": "chk-013",
+    "projectId": "proj-002",
+    "category": "elaboracao",
+    "label": "Elaborar especificações técnicas dos equipamentos",
+    "status": "concluido",
+    "required": true,
+    "completedAt": "2026-01-12T11:00:00Z"
+  },
+  {
+    "id": "chk-014",
+    "projectId": "proj-002",
+    "category": "elaboracao",
+    "label": "Preparar documentação de contrapartida (20%)",
+    "status": "concluido",
+    "required": true,
+    "completedAt": "2026-01-20T10:15:00Z"
+  },
+  {
+    "id": "chk-015",
+    "projectId": "proj-002",
+    "category": "elaboracao",
+    "label": "Submeter proposta no sistema",
+    "status": "concluido",
+    "required": true,
+    "completedAt": "2026-02-10T16:45:00Z"
+  },
+  {
+    "id": "chk-016",
+    "projectId": "proj-002",
+    "category": "prestacao",
+    "label": "Aguardar homologação da proposta",
+    "status": "em_andamento",
+    "required": true
+  },
+  {
+    "id": "chk-017",
+    "projectId": "proj-002",
+    "category": "prestacao",
+    "label": "Realizar processo licitatório",
+    "status": "pendente",
+    "required": true
+  },
+  {
+    "id": "chk-018",
+    "projectId": "proj-002",
+    "category": "prestacao",
+    "label": "Receber e conferir equipamentos",
+    "status": "pendente",
+    "required": true
+  },
+  {
+    "id": "chk-019",
+    "projectId": "proj-002",
+    "category": "prestacao",
+    "label": "Instalar equipamentos nas UBS",
+    "status": "pendente",
+    "required": true
+  },
+  {
+    "id": "chk-020",
+    "projectId": "proj-002",
+    "category": "prestacao",
+    "label": "Prestar contas à concedente",
+    "status": "pendente",
+    "required": true
+  },
+  {
+    "id": "chk-021",
+    "projectId": "proj-006",
+    "category": "elaboracao",
+    "label": "Realizar diagnóstico energético",
+    "description": "Levantamento de pontos de iluminação existentes e consumo atual.",
+    "status": "concluido",
+    "required": true,
+    "completedAt": "2025-12-15T14:00:00Z"
+  },
+  {
+    "id": "chk-022",
+    "projectId": "proj-006",
+    "category": "elaboracao",
+    "label": "Elaborar Projeto de Engenharia Elétrica",
+    "status": "em_andamento",
+    "required": true
+  },
+  {
+    "id": "chk-023",
+    "projectId": "proj-006",
+    "category": "elaboracao",
+    "label": "Preparar Plano de Trabalho",
+    "status": "em_andamento",
+    "required": true
+  },
+  {
+    "id": "chk-024",
+    "projectId": "proj-006",
+    "category": "elaboracao",
+    "label": "Reunir certidões de regularidade",
+    "status": "pendente",
+    "required": true
+  },
+  {
+    "id": "chk-025",
+    "projectId": "proj-006",
+    "category": "elaboracao",
+    "label": "Elaborar planilha orçamentária detalhada",
+    "status": "pendente",
+    "required": true
+  },
+  {
+    "id": "chk-026",
+    "projectId": "proj-006",
+    "category": "prestacao",
+    "label": "Contratar empresa executora",
+    "status": "pendente",
+    "required": true
+  },
+  {
+    "id": "chk-027",
+    "projectId": "proj-006",
+    "category": "prestacao",
+    "label": "Realizar instalação dos pontos LED",
+    "status": "pendente",
+    "required": true
+  },
+  {
+    "id": "chk-028",
+    "projectId": "proj-006",
+    "category": "prestacao",
+    "label": "Medir economia energética alcançada",
+    "status": "pendente",
+    "required": false
+  },
+  {
+    "id": "chk-029",
+    "projectId": "proj-006",
+    "category": "prestacao",
+    "label": "Organizar documentação fiscal",
+    "status": "pendente",
+    "required": true
+  },
+  {
+    "id": "chk-030",
+    "projectId": "proj-006",
+    "category": "prestacao",
+    "label": "Prestar contas",
+    "status": "pendente",
+    "required": true
+  },
+  {
+    "id": "chk-031",
+    "projectId": "proj-004",
+    "category": "prestacao",
+    "label": "Receber veículos aprovados",
+    "status": "concluido",
+    "required": true,
+    "completedAt": "2026-01-28T09:30:00Z"
+  },
+  {
+    "id": "chk-032",
+    "projectId": "proj-004",
+    "category": "prestacao",
+    "label": "Emplacar veículos",
+    "status": "em_andamento",
+    "required": true
+  },
+  {
+    "id": "chk-033",
+    "projectId": "proj-004",
+    "category": "prestacao",
+    "label": "Treinar motoristas",
+    "status": "pendente",
+    "required": true
+  },
+  {
+    "id": "chk-034",
+    "projectId": "proj-004",
+    "category": "prestacao",
+    "label": "Iniciar operação nas rotas",
+    "status": "pendente",
+    "required": true
+  },
+  {
+    "id": "chk-035",
+    "projectId": "proj-004",
+    "category": "prestacao",
+    "label": "Prestar contas ao FNDE",
+    "status": "pendente",
+    "required": true
+  }
+]
